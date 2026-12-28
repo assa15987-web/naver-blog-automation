@@ -1,0 +1,26 @@
+# 비밀 키 및 환경 설정 (절대 커밋 금지)
+.env
+
+# 브라우저 로그인 세션/쿠키 (절대 커밋 금지)
+browser_profile/
+tistory_browser_profile/
+
+# 생성된 개인 초안 및 개인 사진
+generated_drafts/
+tistory_drafts/
+posts/*
+!posts/예시_맛집_포스팅/
+posts/예시_맛집_포스팅/*
+!posts/예시_맛집_포스팅/memo.txt
+
+# 파이썬 가상환경 및 캐시
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# 티스토리 관련 로컬 파일 제외
+tistory_*.py
+티스토리_시작하기.bat
+당신의마케터_애드센스_승인가이드.md
